@@ -1,0 +1,12 @@
+{
+    "projectName": "UniversityStudents",
+    "languages": [{
+        "id": "university-students",
+        "grammar": "src/language/university-students.langium",
+        "fileExtensions": [".unis"],
+        "textMate": {
+            "out": "syntaxes/university-students.tmLanguage.json"
+        }
+    }],
+    "out": "src/language/generated"
+}

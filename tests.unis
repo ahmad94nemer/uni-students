@@ -1,0 +1,16 @@
+// Declarations of students and their age
+student Ahmad age 25
+student Bob age 15
+
+// Declarations of university disciplines
+discipline Computer_Science
+discipline Law
+discipline Vogon_Poetry
+
+// Declarations of universities where you can study
+university CAU {
+    disciplines Computer_Science, Law
+}
+// Statements about who studies what and where
+Ahmad studies Computer_Science at CAU
+Bob studies Vogon_Poetry at CAU
